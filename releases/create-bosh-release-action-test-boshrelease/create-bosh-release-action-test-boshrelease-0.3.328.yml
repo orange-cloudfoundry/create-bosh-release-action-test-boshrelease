@@ -1,0 +1,5 @@
+name: create-bosh-release-action-test-boshrelease
+version: 0.3.328
+commit_hash: eb700ca
+uncommitted_changes: true
+no_compression: false
