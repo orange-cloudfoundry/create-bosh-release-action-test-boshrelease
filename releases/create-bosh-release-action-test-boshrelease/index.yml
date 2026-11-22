@@ -17,6 +17,8 @@ builds:
     version: 0.3.105
   05638702-abef-4d5c-6423-49c6d21d27ad:
     version: 0.3.142
+  05ff34c9-06d4-4e5c-4fa1-9892967e5f1f:
+    version: 0.3.0
   06148209-14a0-43fb-5a21-7e8789bbb156:
     version: 0.3.215
   068d0c2a-0dee-4d93-4d91-2f8574510d37:
@@ -585,8 +587,6 @@ builds:
     version: 0.3.139
   e2faa149-c734-4e5f-5ac2-08a15e7c07c1:
     version: 0.3.93
-  e3d56cdc-1633-460b-7e00-1c1b933f59f6:
-    version: 0.3.0
   e408ee52-4282-4fc0-5b74-dd27409ca862:
     version: 0.3.149
   e4d3cc7a-ff35-4561-4c86-ec35f7d1d1b6:
