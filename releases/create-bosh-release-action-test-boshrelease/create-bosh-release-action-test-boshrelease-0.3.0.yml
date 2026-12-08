@@ -1,5 +1,5 @@
 name: create-bosh-release-action-test-boshrelease
 version: 0.3.0
-commit_hash: d3b0594
+commit_hash: 9bf811b
 uncommitted_changes: false
 no_compression: false
